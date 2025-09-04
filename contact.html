@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-BIT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    #db{
+        background-color:#56158B ;
+      }
+      #ho:hover{
+        background-color:#8864a6 ;
+        border-radius: 5px;
+      }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg "style=" background-color:#56158B">
+        <div class="container-fluid">
+           <a class="navbar-brand" href="#"> <img src="images/bit-ban.png" alt="" width="250" height="50"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"  id="ho">
+                        <a class="nav-link" aria-current="page" href="index.html"style="color: aliceblue;">Home</a>
+                    </li>
+                    <li class="nav-item"  id="ho">
+                         <a class="nav-link" href="about.html"style="color: aliceblue;">About BIT</a>
+                    </li>
+                    <li class="nav-item"  id="ho">
+                         <a class="nav-link" href="department.html"style="color: aliceblue;">Academics</a>
+                    </li>
+                    <li class="nav-item"  id="ho">
+                        <a class="nav-link active" href="#"style="color: aliceblue;">Admissions</a>
+                    </li>&nbsp;
+                    <li class="nav-item">
+                        <center><button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#Modal">Registration Form</button></center>
+<!-- Modal -->
+<div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="ModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel" style="color:#56158B ;">Admission form</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <form action="" style="max-width:800px;margin:auto;">
+            <div class="form-group">
+             <label for="Name" class="form-label">Name</label>
+             <input type="text" class="form-control" name="name" id="name" placeholder="Enter your name" required>
+             <label for="DOB" class="form-label">DOB</label>
+             <input type="date" class="form-control" name="dob" id="dob">
+             <label for="Email" class="form-label">Email</label>
+             <input type="text" class="form-control" name="email" id="email" placeholder="Enter your email" required>
+             <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" name="password" id="password" placeholder="Enter your password" required>
+            <label for="Phone" class="form-label">Phone No</label>
+             <input type="number" class="form-control" name="phone" id="phone" placeholder="+91 XXXXX XXXXX" required>
+             <label for="Address" class="form-label">Address</label>
+             <textarea class="form-control" class="form-control" name="description" id="description" cols="50" rows="10" placeholder="Enter your addresss" required></textarea><br>
+             </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-success">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+</li>
+                </ul>
+            </div>
+         </div>
+    </nav><br>
+    <div class="container">
+    <center><h2 style="color:#56158B"></h2></center>
+    <center><button style="background-color: #9250c8;border-radius: 5px;border:#9250c8;color: white;padding: 8px;" id="top"><h4>Admissions</h4></button></center><br>
+    <center><h6 style="color:#33025b;">Home > Admissions</h6></center><hr style="color: #56158B;">
+    <center><button style="background-color: #9250c8;border-radius: 3px;border:#9250c8;padding: 10px;color: white" >B.E/B.Tech</button>&nbsp;&nbsp;
+    <button style="background-color: #9250c8;border-radius: 3px;border:#9250c8;padding: 10px;color: white">B.E/B.Tech Lateral</button>&nbsp;&nbsp;
+    <button style="background-color: #9250c8;border-radius: 3px;border:#9250c8;padding: 10px;color: white">M.E/M.Tech/M.B.A</button><br><br> 
+    <h4 >ORIGINAL DOCUMENTS TO BE PRODUCED AT THE TIME OF ADMISSION</h4><br>
+    <h6 style="background-color: #56158B;color: aliceblue;padding: 30px;"> Candidates are instructed to retain required number of photocopies (xerox) of their certificates
+       with them for various future requirements, as the original certificates will be retained at college for some time.</h6><br>
+    </center>
+    <div style="background-color: rgb(233, 230, 227);padding: 30px;margin: 10px;border-radius: 5px;">
+        <p>> Community Certificate (Permanent card or digitally signed e-Certificate Only)</p>
+        <p>> Transfer / Conduct certificate</p>
+        <p>> +2 & +1 & UG & Diploma / Equivalent Mark sheets</p>
+        <p>> 10th Mark sheet</p>
+        <p>> Passport size photograph of the student – 1 No.</p>
+        <p>> Physical Fitness Certificate – Obtained from any registered medical practitioner</p>
+        <p>> Photo copy of student’s Aadhaar Card</p>
+      </div> <br><hr style="color: #56158B;">
+      <center ><h3>Login</h3></center>
+    <div style="background-color: #c29ce2;padding: 10px;border-radius: 5px;">
+       <form action="" style="max-width:800px;margin:auto;">
+            <label for="Name" class="form-label" >Username</label>
+            <input type="text" class="form-control" name="name" id="name" placeholder="Enter your name" required>
+            <label for="Email" class="form-label" >Email</label>
+            <input type="text" class="form-control" name="email" id="email" placeholder="Enter your email" required>
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" name="password" id="password" placeholder="Enter your password" required><br>
+            <center><button type="button" class="btn btn-primary" style="background-color:#56158B">Sign in</button></center>
+        </form>
+      </div>
+        <br>
+    
+    </div><br><br>
+    <center>
+    <div id="db">
+  <hr>
+<div class="container">
+  <img src="images/Lodn.png" alt="" width="80px">
+  <address style="color: white;">Alathukombai - Post,<br>
+Sathyamangalam - 638 401,<br>
+Erode District, Tamil Nadu, <br>India.</address><hr style="color:white;">
+<footer style="color: white;">2025 BIT &copy;.All Rights Reserved.</footer>
+</div>
+</div></center>
+</body>
+</html>
